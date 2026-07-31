@@ -1,0 +1,8 @@
+﻿origem;destino;voo;preco;airline;cep;endereco;cidade;nomeCartao;numCartao;tipoCartao;mesCartao;rememberMe;estado;anoCartao;nome
+Paris;Buenos Aires;43;472.56;Virgin America;29108031;Rua Benedito das Neves;Vila Velha;Patrick;12345;Visa;11;on;ES;2032;Patrick
+Philadelphia;Rome;234;432.98;United Airlines;66015-200;Travessa Presidente Pernambuco;Belém;Fulano de Tal;54321;American Express;9;off;PA;2030;Ciclano
+Boston;London;9696;200.98;Aer Lingus;66030-168;Vila Hanna;Belém;Ciclano T.;98776;Diner's Club;2;;PA;2027;Beltrano
+Portland;Berlin;12;765.32;Lufthansa;49010-030;Avenida Rio Branco;Aracaju;Beltrano T. M;78907;;;;SE;;Fulano
+San Diego;New York;4346;233.98;;;;;;;;;;;;
+Mexico City;Dublin;;;;;;;;;;;;;;
+São Paolo;Cairo;;;;;;;;;;;;;;
